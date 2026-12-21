@@ -98,5 +98,13 @@ Users should cite the original DUKE-BREAST-CANCER-MRI dataset and comply with th
 
 https://drive.google.com/file/d/1bV3pEe5O-bqKaDyLU5hqRVwodnCoyre4/view?usp=sharing
 
+## ⏬ More details of Duke DCE-MRI training
+
+1. Duke model weights: https://drive.google.com/file/d/1FLLMEp7DNSZX5APKqgM2D9u-VSHtJMfg/view
+2. The training and test splits are provided in `duke_train0725.txt` and `duke_test0725.txt`, respectively.
+3. For inverse normalization and metric calculation, refer to `cal_psnr_ssim_art1_en.py`.
+
+
+
 ## ❤️ Acknowledgement
 This code is mainly built upon [ControlNet](https://github.com/lllyasviel/ControlNet/tree/main),  thanks to their invaluable contributions.
