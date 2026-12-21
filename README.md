@@ -103,6 +103,7 @@ https://drive.google.com/file/d/1bV3pEe5O-bqKaDyLU5hqRVwodnCoyre4/view?usp=shari
 1. Duke model weights: https://drive.google.com/file/d/1FLLMEp7DNSZX5APKqgM2D9u-VSHtJMfg/view
 2. The training and test splits are provided in `duke_train0725.txt` and `duke_test0725.txt`, respectively.
 3. For inverse normalization and metric calculation, refer to `cal_psnr_ssim_art1_en.py`.
+4. We directly used the preprocessed acquisition time information provided by the CCNet projectt, and we are grateful to the CCNet authors for their efforts in processing and organizing these data. The metadata file is publicly available here:​ https://github.com/RichardObi/ccnet/blob/main/data/LDM_metadata.csv​ This file contains the acquisition times for each phase along with the corresponding patient IDs. 
 
 
 
